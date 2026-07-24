@@ -48,7 +48,7 @@
               class="rounded-2xl bg-green-400 p-6 shadow-lg flex flex-col items-center"
             >
               <img
-                :src="mashina.img"
+                :src="mashina.image"
                 :alt="mashina.title"
                 class="h-48 object-contain mb-4"
               />
